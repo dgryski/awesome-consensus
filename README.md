@@ -108,6 +108,12 @@ A curated selection of artisanal consensus algorithms and hand-crafted distribut
 * [The Stellar Consensus Protocol: A Federated Model for Internet-level Consensus](https://www.stellar.org/papers/stellar-consensus-protocol.pdf)
 * [Understanding the Stellar Consensus Protocol](https://medium.com/interstellar/understanding-the-stellar-consensus-protocol-423409aad32e)
 
+## Hashgraph
+
+* [Hiero Consensus Specifications](https://github.com/hiero-ledger/hiero-consensus-specifications) - Open-source specifications for Hashgraph consensus protocols, including HCS (Hashgraph Consensus Service) standards, protocol definitions, and API documentation
+* [Hiero Standards Documentation](https://hol.org/docs/standards/) - Technical documentation and reference implementations for Hashgraph consensus
+* [The Swirlds Hashgraph Consensus Algorithm](https://www.swirlds.com/downloads/SWIRLDS-TR-2016-01.pdf) - Original Hashgraph whitepaper describing the asynchronous Byzantine Fault Tolerant consensus mechanism
+
 ## Distributed Consensus
 
 * [Heidi Howard - Distributed Consensus: Making Impossible Possible](https://www.youtube.com/watch?v=gYkueS5sKqo)
