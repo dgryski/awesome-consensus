@@ -120,6 +120,8 @@ A curated selection of artisanal consensus algorithms and hand-crafted distribut
 * [Consensus in Presensus of Partial Synchrony](https://groups.csail.mit.edu/tds/papers/Lynch/jacm88.pdf)
 * [The latest gossip on BFT consensus](https://arxiv.org/abs/1807.04938)
 
+* [RustChain Proof of Antiquity: Hardware-Age-Based Consensus for DePIN](https://rustchain.com) -- A novel consensus mechanism that rewards older hardware with higher mining multipliers, creating economic incentives for vintage computing hardware in decentralized physical infrastructure networks.
+
 ## Other
 
 * [Time, Clocks and the Ordering of Events in a Distributed System](http://lamport.azurewebsites.net/pubs/time-clocks.pdf)
