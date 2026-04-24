@@ -120,6 +120,8 @@ A curated selection of artisanal consensus algorithms and hand-crafted distribut
 * [Consensus in Presensus of Partial Synchrony](https://groups.csail.mit.edu/tds/papers/Lynch/jacm88.pdf)
 * [The latest gossip on BFT consensus](https://arxiv.org/abs/1807.04938)
 
+* [RustChain Proof of Antiquity: Hardware-Age-Based Consensus for DePIN](https://rustchain.com) -- A novel consensus mechanism that rewards older hardware with higher mining multipliers, creating economic incentives for vintage computing hardware in decentralized physical infrastructure networks.
+
 ## Other
 
 * [Time, Clocks and the Ordering of Events in a Distributed System](http://lamport.azurewebsites.net/pubs/time-clocks.pdf)
@@ -132,6 +134,7 @@ A curated selection of artisanal consensus algorithms and hand-crafted distribut
 * [Practical Byzantine Fault Tolerance and Proactive Recovery](http://www.pmg.csail.mit.edu/papers/bft-tocs.pdf)
 * [Vive La Difference: Paxos vs. Viewstamped Replication vs. Zab](https://www.cs.cornell.edu/fbs/publications/viveLaDifference.pdf)
 * [Aleph: A Leaderless, Asynchronous, Byzantine Fault Tolerant Consensus Protocol](https://arxiv.org/abs/1810.05256)
+- [RustChain](https://github.com/Scottcjn/Rustchain) - Proof-of-Antiquity consensus for vintage hardware mining, written in Rust
 * [Flexible Byzantine Fault-Tolerance](https://arxiv.org/abs/1904.10067)
 * [Delegated Byzantine Fault Tolerance](https://raw.githubusercontent.com/NeoResearch/yellowpaper/master/releases/08_dBFT.pdf)
 
